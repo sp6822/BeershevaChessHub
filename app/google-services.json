@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "755090911682",
+    "project_id": "beershevachesshub",
+    "storage_bucket": "beershevachesshub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755090911682:android:4b1de875f6e91f7d8e665b",
+        "android_client_info": {
+          "package_name": "com.example.BeershevaChessHub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBA_5-3NZSsvgd0dV8vG9OATc9B3utbu00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
