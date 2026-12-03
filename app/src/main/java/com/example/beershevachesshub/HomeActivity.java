@@ -49,7 +49,7 @@ public class HomeActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 Toast.makeText(HomeActivity.this, "עובר לאתגר מהיר...", Toast.LENGTH_SHORT).show();
-                // startActivity(new Intent(HomeActivity.this, QuickChallengeActivity.class));
+                 startActivity(new Intent(HomeActivity.this, BlitzIntroActivity.class));
             }
         });
 
@@ -76,7 +76,7 @@ public class HomeActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 Toast.makeText(HomeActivity.this, "עובר לחידת היום...", Toast.LENGTH_SHORT).show();
-                // startActivity(new Intent(HomeActivity.this, DailyPuzzleActivity.class));
+                 startActivity(new Intent(HomeActivity.this, DailyPuzzleActivity.class));
             }
         });
 

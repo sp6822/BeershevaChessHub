@@ -6,6 +6,7 @@ import android.view.View;
 import android.widget.ArrayAdapter;
 import android.widget.ImageButton;
 import android.widget.ImageView;
+import android.widget.ScrollView;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -88,23 +89,22 @@ public class DailyPuzzleActivity extends AppCompatActivity {
     private void loadPuzzles() {
         allPuzzles.clear();
 
-        // חידה 1 (מהלך אחד) עם התמונה puzzle_1
+        // חידה 1 (מהלך אחד)
         allPuzzles.add(new ChessPuzzle(
                 1,
-                R.drawable.puzzle_1,
-                "לבן משחק — מט ב2 מהלכים?",
+                R.drawable.puzzle_3,
+                "לבן משחק — מה המהלך הטוב ביותר?",
                 "קל",
-                Collections.singletonList("מלכה:h1")
+                Collections.singletonList("מלכה:e7")
         ));
 
-        // דוגמה לחידה עם יותר ממהלך אחד (2 מהלכים):
-        // כשתוסיפי תמונה נוספת (למשל puzzle_2) החליפי את ה-drawable
+        // חידה 2 (2 מהלכים)
         allPuzzles.add(new ChessPuzzle(
                 2,
                 R.drawable.puzzle_1,
                 "שחור משחק — מצא את סדרת המהלכים (2 מהלכים)",
                 "קשה",
-                Arrays.asList("צריח:z1", "מלכה:h1")
+                Arrays.asList("מלכה:h1", "צריח:g1")
         ));
     }
 
@@ -183,7 +183,8 @@ public class DailyPuzzleActivity extends AppCompatActivity {
             tvFeedback.setTextColor(Color.parseColor("#B71C1C"));
             tvFeedback.setBackgroundColor(Color.parseColor("#FFEBEE"));
         }
-    }
+        }
+
 
     private void setupListeners() {
         btnBackHome.setOnClickListener(new View.OnClickListener() {

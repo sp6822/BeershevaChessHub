@@ -37,6 +37,17 @@
             android:name=".HomeActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".DailyPuzzleActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BlitzIntroActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BlitzChallengeActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

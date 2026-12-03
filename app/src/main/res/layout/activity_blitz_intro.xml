@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="אתגר מהיר (בליץ)"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="מטרת האתגר: פתרו כמה שיותר חידות שחמט רנדומליות בתוך 2 דקות!\n\n• ניקוד: קל = 60 נקודות, בינוני = 100 נקודות, קשה = 150 נקודות.\n• שימו לב: נקודות מתקבלות רק אם פתרתם נכון בניסיון הראשון.\n• טעיתם? תצטרכו למצוא את המהלך הנכון כדי להמשיך, אך ללא ניקוד על אותה חידה."
+        android:textSize="17sp"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="28dp" />
+
+    <Button
+        android:id="@+id/btnStartBlitz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="התחילו לשחק"
+        android:textSize="18sp"
+        android:paddingVertical="12dp" />
+
+</LinearLayout>
